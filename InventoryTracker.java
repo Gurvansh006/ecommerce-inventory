@@ -12,6 +12,10 @@ public String checkStockLevel(String sku) {
     if (qty >= 5) return "MEDIUM";
     return "LOW";
 }
+public boolean alertLowStock(String sku) {
+    int qty = getQuantity(sku);
+    return qty < 5;
+}
 
 
     
